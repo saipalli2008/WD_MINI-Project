@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Portal</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: blue;
+            color: white;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            margin: 5px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+        .page {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Information Portal</h1>
+
+    <button onclick="show('home')">Home</button>
+    <button onclick="show('profile')">Profile</button>
+    <button onclick="show('marks')">Marks</button>
+    <button onclick="show('attendance')">Attendance</button>
+
+    <div class="box">
+
+        <div id="home" class="page">
+            <h2>Welcome Student!</h2>
+            <p>Welcome to Student Information Portal.</p>
+        </div>
+
+        <div id="profile" class="page">
+            <h2>Student Profile</h2>
+            <p>Name: Leela Sai Prasad</p>
+            <p>Roll No: 26001831</p>
+            <p>Course: B.Tech CSE</p>
+            <p>Year: First Year</p>
+        </div>
+
+        <div id="marks" class="page">
+            <h2>Student Marks</h2>
+            <p>Mathematics: 85</p>
+            <p>Physics: 78</p>
+            <p>Programming: 92</p>
+            <p>English: 88</p>
+        </div>
+
+        <div id="attendance" class="page">
+            <h2>Attendance Details</h2>
+            <p>Mathematics: 90%</p>
+            <p>Physics: 85%</p>
+            <p>Programming: 95%</p>
+            <p>English: 80%</p>
+        </div>
+
+    </div>
+
+    <script>
+        function show(id) {
+            var pages = document.getElementsByClassName("page");
+
+            for (var i = 0; i < pages.length; i++) {
+                pages[i].style.display = "none";
+            }
+
+            document.getElementById(id).style.display = "block";
+        }
+
+        show("home");
+    </script>
+
+</body>
+</html>
